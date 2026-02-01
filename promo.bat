@@ -1,0 +1,2 @@
+python nitropromo.py
+pause

@@ -1,0 +1,2 @@
+python nitrogift.py
+pause
